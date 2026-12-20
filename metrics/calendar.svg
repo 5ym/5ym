@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~74
+                            Average per day at ~73.80
                         </div>
                     </section>
                 </div>
@@ -267,10 +267,10 @@
                                 <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.7120879120879122 0,1.712087912087912 z"/>
                                 <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.712087912087912 1.7,2.7120879120879122 z"/>
                             </g>
-                            <g transform="translate(-3.4, 7.67032967032967)">
+                            <g transform="translate(-3.4, 7.657142857142857)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.32967032967033 0,1.3296703296703296 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3296703296703296 1.7,2.32967032967033 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.342857142857143 0,1.342857142857143 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.342857142857143 1.7,2.342857142857143 z"/>
                             </g>
                             <g transform="translate(-5.1, 5.334065934065934)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -351,10 +351,10 @@
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2527472527472527 0,2.2527472527472527 z"/>
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2527472527472527 1.7,3.2527472527472527 z"/>
                             </g>
-                            <g transform="translate(-6.8, 9.156043956043955)">
+                            <g transform="translate(-6.8, 9.182417582417582)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.843956043956044 0,1.843956043956044 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.843956043956044 1.7,2.843956043956044 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8175824175824173 0,1.8175824175824176 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8175824175824176 1.7,2.8175824175824173 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.762637362637363)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -388,10 +388,10 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.4087912087912087 0,1.4087912087912087 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.4087912087912087 1.7,2.4087912087912087 z"/>
                             </g>
-                            <g transform="translate(-6.8, 7.718681318681319)">
+                            <g transform="translate(-6.8, 7.758241758241758)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.281318681318681 0,3.281318681318681 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.281318681318681 1.7,4.281318681318681 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.241758241758242 0,3.241758241758242 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.241758241758242 1.7,4.241758241758242 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.103296703296703)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -531,10 +531,10 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.687912087912088 0,2.687912087912088 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.687912087912088 1.7,3.687912087912088 z"/>
                             </g>
-                            <g transform="translate(-5.1, 6.92967032967033)">
+                            <g transform="translate(-5.1, 6.942857142857143)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.07032967032967 0,3.07032967032967 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.07032967032967 1.7,4.07032967032967 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.057142857142857 0,3.057142857142857 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.057142857142857 1.7,4.057142857142857 z"/>
                             </g>
                             <g transform="translate(-6.8, 9.076923076923077)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -583,10 +583,10 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.094505494505494 0,2.094505494505494 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.094505494505494 1.7,3.094505494505494 z"/>
                             </g>
-                            <g transform="translate(-10.2, 10.193406593406593)">
+                            <g transform="translate(-10.2, 10.206593406593406)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8065934065934064 0,2.8065934065934064 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.8065934065934064 1.7,3.8065934065934064 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.7934065934065933 0,2.7934065934065933 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.7934065934065933 1.7,3.7934065934065933 z"/>
                             </g>
                         </g>
                         <g transform="translate(23.8, 14)">
@@ -615,15 +615,15 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.501098901098901 0,1.501098901098901 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.501098901098901 1.7,2.501098901098901 z"/>
                             </g>
-                            <g transform="translate(-8.5, 9.325274725274724)">
+                            <g transform="translate(-8.5, 9.338461538461537)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.674725274725275 0,2.674725274725275 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.674725274725275 1.7,3.674725274725275 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.661538461538462 0,2.661538461538462 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.661538461538462 1.7,3.661538461538462 z"/>
                             </g>
-                            <g transform="translate(-10.2, 8.241758241758241)">
+                            <g transform="translate(-10.2, 8.268131868131867)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.758241758241758 0,4.758241758241758 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.758241758241758 1.7,5.758241758241758 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.731868131868132 0,4.731868131868132 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.731868131868132 1.7,5.731868131868132 z"/>
                             </g>
                         </g>
                         <g transform="translate(25.5, 15)">
@@ -638,14 +638,14 @@
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.5296703296703296 1.7,3.5296703296703296 z"/>
                             </g>
                             <g transform="translate(-3.4, 6.127472527472527)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8725274725274725 0,2.8725274725274725 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.8725274725274725 1.7,3.8725274725274725 z"/>
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8725274725274725 0,2.8725274725274725 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.8725274725274725 1.7,3.8725274725274725 z"/>
                             </g>
-                            <g transform="translate(-5.1, 5.901098901098901)">
+                            <g transform="translate(-5.1, 5.940659340659341)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.098901098901099 0,4.098901098901099 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.098901098901099 1.7,5.098901098901099 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.059340659340659 0,4.059340659340659 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.059340659340659 1.7,5.059340659340659 z"/>
                             </g>
                             <g transform="translate(-6.8, 9.63076923076923)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -694,10 +694,10 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.197802197802198 0,1.1978021978021978 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1978021978021978 1.7,2.197802197802198 z"/>
                             </g>
-                            <g transform="translate(-10.2, 9.652747252747254)">
+                            <g transform="translate(-10.2, 9.665934065934067)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.347252747252748 0,3.3472527472527474 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.3472527472527474 1.7,4.347252747252748 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.334065934065935 0,3.334065934065934 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.334065934065934 1.7,4.334065934065935 z"/>
                             </g>
                         </g>
                         <g transform="translate(28.9, 17)">
@@ -731,10 +731,10 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3164835164835162 0,1.3164835164835165 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3164835164835165 1.7,2.3164835164835162 z"/>
                             </g>
-                            <g transform="translate(-10.2, 7.951648351648352)">
+                            <g transform="translate(-10.2, 8.004395604395604)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,6.048351648351648 0,5.048351648351648 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,5.048351648351648 1.7,6.048351648351648 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.995604395604396 0,4.995604395604396 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.995604395604396 1.7,5.995604395604396 z"/>
                             </g>
                         </g>
                         <g transform="translate(30.599999999999998, 18)">
@@ -805,10 +805,10 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0527472527472526 0,1.0527472527472528 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0527472527472528 1.7,2.0527472527472526 z"/>
                             </g>
-                            <g transform="translate(-10.2, 10.219780219780219)">
+                            <g transform="translate(-10.2, 10.232967032967032)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.78021978021978 0,2.78021978021978 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.78021978021978 1.7,3.78021978021978 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.767032967032967 0,2.767032967032967 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.767032967032967 1.7,3.767032967032967 z"/>
                             </g>
                         </g>
                         <g transform="translate(34, 20)">
@@ -911,10 +911,10 @@
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0527472527472526 0,1.0527472527472528 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0527472527472528 1.7,2.0527472527472526 z"/>
                             </g>
-                            <g transform="translate(-8.5, 10.472527472527473)">
+                            <g transform="translate(-8.5, 10.498901098901099)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.5274725274725274 0,1.5274725274725274 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5274725274725274 1.7,2.5274725274725274 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.501098901098901 0,1.501098901098901 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.501098901098901 1.7,2.501098901098901 z"/>
                             </g>
                             <g transform="translate(-10.2, 9.125274725274725)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -985,10 +985,10 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.975824175824176 0,1.975824175824176 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.975824175824176 1.7,2.975824175824176 z"/>
                             </g>
-                            <g transform="translate(-8.5, 9.008791208791209)">
+                            <g transform="translate(-8.5, 9.035164835164835)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.9912087912087912 0,2.9912087912087912 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.9912087912087912 1.7,3.9912087912087912 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.964835164835165 0,2.964835164835165 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.964835164835165 1.7,3.964835164835165 z"/>
                             </g>
                             <g transform="translate(-10.2, 11.578021978021978)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1012,25 +1012,25 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.843956043956044 0,1.843956043956044 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.843956043956044 1.7,2.843956043956044 z"/>
                             </g>
-                            <g transform="translate(-5.1, 6.270329670329671)">
+                            <g transform="translate(-5.1, 6.323076923076924)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.72967032967033 0,3.7296703296703297 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.7296703296703297 1.7,4.72967032967033 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.676923076923077 0,3.676923076923077 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.676923076923077 1.7,4.676923076923077 z"/>
                             </g>
                             <g transform="translate(-6.8, 8.83956043956044)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.1604395604395608 0,2.1604395604395608 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.1604395604395608 1.7,3.1604395604395608 z"/>
                             </g>
-                            <g transform="translate(-8.5, 9.786813186813188)">
+                            <g transform="translate(-8.5, 9.852747252747253)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2131868131868133 0,2.2131868131868133 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2131868131868133 1.7,3.2131868131868133 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.147252747252747 0,2.147252747252747 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.147252747252747 1.7,3.147252747252747 z"/>
                             </g>
-                            <g transform="translate(-10.2, 10.061538461538461)">
+                            <g transform="translate(-10.2, 10.14065934065934)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.9384615384615387 0,2.9384615384615387 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.9384615384615387 1.7,3.9384615384615387 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8593406593406594 0,2.8593406593406594 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.8593406593406594 1.7,3.8593406593406594 z"/>
                             </g>
                         </g>
                     </g>
