@@ -17,7 +17,7 @@ jobs:
       # 各セクションを別々の SVG に出力し、最後にまとめてコミットする
       # (1 枚の SVG に columns 表示すると GitHub 上でレイアウトが崩れるため)
       - name: Contributions calendar
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
@@ -29,7 +29,7 @@ jobs:
           plugin_isocalendar_duration: half-year
 
       - name: Languages
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
@@ -43,7 +43,7 @@ jobs:
           plugin_languages_details: percentage
 
       - name: Achievements
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
@@ -58,7 +58,7 @@ jobs:
           plugin_achievements_secrets: no
 
       - name: RSS
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
@@ -71,7 +71,7 @@ jobs:
           plugin_rss_limit: 3
 
       - name: Follow-up
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
@@ -82,7 +82,7 @@ jobs:
           plugin_followup: yes
 
       - name: Followers
-        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+        uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: none
